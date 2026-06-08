@@ -51,6 +51,7 @@ export function Navbar() {
           </motion.div>
         )}
       </AnimatePresence>
+      <script src="https://assets.adobedtm.com/cec53dfef66c/00a3c15aed3f/launch-0e7a8bd5dcd0-development.min.js" async></script>
     </header>
   );
 }
